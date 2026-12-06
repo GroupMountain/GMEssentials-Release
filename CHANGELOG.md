@@ -7,12 +7,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [26.60.1] - 2026-11-11
+
+### Changed
+- Inline AddonLoader
+
+**Full Changelog**: https://github.com/GroupMountain/GMEssentials/compare/v26.60.0...v26.60.1
+
+## [26.60.0] - 2026-11-11
+
+### Changed
+- Adapt to Levilamina 26.60.0
+- Remove feature TrustSkin
+
+**Full Changelog**: https://github.com/GroupMountain/GMEssentials/compare/v26.51.0...v26.60.0
+
+## [26.51.0] - 2026-09-25
+
+### Changed
+- Adapt to Levilamina 26.51.0
+- Fix to correctly ban entities from dispensers
+
+**Full Changelog**: https://github.com/GroupMountain/GMEssentials/compare/v0.10.0...v26.51.0
+
 ## [0.10.0] - 2026-07-12
 
 ### Changed
 
 - feat: Adapted to LeviLamina 26.20.0. @wed150
 - fix: Add container type check for ContainerRead.
+
+## [0.9.0] - 2026-04-19
+
+### Changed
+
+- Adapted to LeviLamina 26.10.x and bds 1.26.10 @zimuya4153
 
 ## [0.8.1] - 2026-02-13
 
@@ -201,7 +230,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#37]: https://github.com/GroupMountain/GMEssentials-Release/issues/37
 [#38]: https://github.com/GroupMountain/GMEssentials-Release/issues/38
 
-[Unreleased]: https://github.com/GroupMountain/GMEssentials/compare/v0.8.1...HEAD
+[Unreleased]: https://github.com/GroupMountain/GMEssentials/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/GroupMountain/GMEssentials/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/GroupMountain/GMEssentials/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/GroupMountain/GMEssentials/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/GroupMountain/GMEssentials/compare/v0.6.2...v0.7.0
